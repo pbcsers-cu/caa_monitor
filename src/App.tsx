@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   BarChart3,
   BookOpen,
@@ -686,6 +687,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <CaaMonitoringPortal />
+      <Analytics />
     </ErrorBoundary>
   );
 }
